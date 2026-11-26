@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#570018">
+<title>Mis XV Martina</title>
+<style>
+  :root{--wine:#570018;--deep:#26000c;--gold:#f5d58a;--gold2:#c99536;--cream:#fff3dc}
+  *{box-sizing:border-box}
+  body{margin:0;background:#170008;color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+  .page{width:min(100%,560px);margin:0 auto;min-height:100vh;padding:22px 16px 36px;
+    background:radial-gradient(ellipse at 50% 20%,#8b1236 0,#570018 42%,#26000c 100%);
+    border-left:1px solid #b7833b;border-right:1px solid #b7833b;position:relative;overflow:hidden}
+  .page:before,.page:after{content:"✦  ❧  ✦  ❧  ✦";display:block;text-align:center;color:var(--gold);letter-spacing:8px;font-size:18px;padding:8px 0}
+  .frame{border:1px solid var(--gold2);outline:1px solid #8c5c22;outline-offset:5px;padding:28px 18px;margin:8px 4px;text-align:center;
+    background:linear-gradient(160deg,rgba(255,255,255,.06),transparent 38%,rgba(0,0,0,.17));}
+  .eyebrow{font-size:clamp(16px,4vw,20px);font-style:italic;color:#ffe8bd;letter-spacing:2px}
+  .crown{font-size:46px;line-height:1.2;filter:drop-shadow(0 2px 6px #f4c86b)}
+  h1{margin:8px 0 0;font-size:clamp(46px,12vw,76px);line-height:.95;color:var(--gold);text-shadow:0 3px 0 #6b3510,0 0 18px #ffcf69}
+  .name{font-size:clamp(42px,11vw,68px);font-style:italic;color:#fff0cf;text-shadow:0 3px 0 #6d1c27,0 0 15px #e5a94d;margin:8px 0 18px}
+  .intro{font-size:20px;line-height:1.5;font-style:italic;max-width:420px;margin:0 auto 20px}
+  .rule{color:var(--gold);font-size:23px;margin:16px 0}
+  .details{display:grid;gap:14px;margin:18px 0}
+  .detail{border-top:1px solid rgba(245,213,138,.55);border-bottom:1px solid rgba(245,213,138,.55);padding:13px 6px}
+  .detail strong{display:block;color:var(--gold);font-size:clamp(23px,6vw,30px);margin-bottom:5px}
+  .detail span{font-size:18px}
+  .count-title{font-size:19px;letter-spacing:3px;color:var(--gold);margin:26px 0 12px}
+  .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+  .unit{border:1px solid var(--gold2);border-radius:9px;padding:12px 3px;background:linear-gradient(#740d2a,#32000f);box-shadow:0 0 13px #d69a3d55}
+  .num{display:block;font-family:Arial,sans-serif;font-size:clamp(27px,7vw,39px);font-weight:bold;color:#fff0cb;text-shadow:0 0 9px #e8b75a}
+  .unit small{display:block;font-size:clamp(9px,2.5vw,12px);letter-spacing:1px;color:var(--gold);margin-top:5px}
+  .gift{margin-top:26px;padding:18px 10px;border:1px solid var(--gold2);border-radius:14px}
+  .gift h2{margin:0 0 8px;color:var(--gold);font-size:29px;font-style:italic}
+  .gift p{font-size:18px;line-height:1.45;margin:8px 0}
+  .alias{display:inline-block;overflow-wrap:anywhere;color:#3b0010;background:linear-gradient(90deg,#f4d48c,#fff0c5,#d6a34a);padding:9px 12px;border-radius:7px;font-family:Arial,sans-serif;font-weight:bold;font-size:16px}
+  .rsvp{margin-top:22px;font-size:19px;line-height:1.5}
+  .phone{font-size:clamp(24px,7vw,32px);font-weight:bold;color:var(--gold);letter-spacing:1px}
+  .closing{font-size:32px;font-style:italic;color:var(--gold);margin-top:24px}
+  .rose{color:#e6a2a9;font-size:24px;letter-spacing:8px}
+  @media(max-width:360px){.frame{padding:23px 12px}.intro{font-size:18px}.countdown{gap:4px}.unit{padding:10px 1px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="frame">
+    <div class="rose">❧ ✦ ❧</div>
+    <div class="crown">♕</div>
+    <div class="eyebrow">Con mucha alegría te invito a celebrar</div>
+    <h1>MIS XV</h1>
+    <div class="name">Martina</div>
+    <p class="intro">Una noche soñada, llena de magia y momentos inolvidables. ¡Quiero compartirla con vos!</p>
+    <div class="rule">──────── ♡ ────────</div>
+    <div class="details">
+      <div class="detail"><strong>SÁBADO 12 DE DICIEMBRE</strong><span>Te espero a partir de las</span></div>
+      <div class="detail"><strong>21:00 hs.</strong><span>Hailander</span></div>
+    </div>
+    <div class="count-title">FALTA PARA LA GRAN NOCHE</div>
+    <div class="countdown" aria-live="polite">
+      <div class="unit"><span class="num" id="days">00</span><small>DÍAS</small></div>
+      <div class="unit"><span class="num" id="hours">00</span><small>HORAS</small></div>
+      <div class="unit"><span class="num" id="minutes">00</span><small>MINUTOS</small></div>
+      <div class="unit"><span class="num" id="seconds">00</span><small>SEGUNDOS</small></div>
+    </div>
+    <div class="rule">──────── ✧ ────────</div>
+    <div class="gift">
+      <h2>Regalo</h2>
+      <p>En efectivo o transferencia.</p>
+      <p><strong>Si elegís transferencia:</strong></p>
+      <div class="alias">Alias: caso.julieta.009.mp</div>
+    </div>
+    <div class="rsvp">Por favor, confirmar asistencia al:<br><span class="phone">3884 478023</span></div>
+    <div class="closing">¡Te espero!</div>
+    <div class="rose">❧ ♡ ❧</div>
+  </section>
+</main>
+<script>
+  // Hora local de Argentina (UTC-3): sábado 12/12/2026 a las 21:00.
+  const target = new Date('2026-12-12T21:00:00-03:00').getTime();
+  const pad = n => String(n).padStart(2,'0');
+  function updateCountdown(){
+    let diff = target - Date.now();
+    if(diff <= 0){
+      document.getElementById('days').textContent='00';
+      document.getElementById('hours').textContent='00';
+      document.getElementById('minutes').textContent='00';
+      document.getElementById('seconds').textContent='00';
+      document.querySelector('.count-title').textContent='¡LLEGÓ EL GRAN DÍA!';
+      return;
+    }
+    const days=Math.floor(diff/86400000); diff%=86400000;
+    const hours=Math.floor(diff/3600000); diff%=3600000;
+    const minutes=Math.floor(diff/60000); diff%=60000;
+    const seconds=Math.floor(diff/1000);
+    document.getElementById('days').textContent=pad(days);
+    document.getElementById('hours').textContent=pad(hours);
+    document.getElementById('minutes').textContent=pad(minutes);
+    document.getElementById('seconds').textContent=pad(seconds);
+  }
+  updateCountdown(); setInterval(updateCountdown,1000);
+</script>
+</body>
+</html>
